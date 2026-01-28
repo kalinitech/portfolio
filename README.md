@@ -1,29 +1,12 @@
-# Jared Andika - Portfolio Website
+# Portfolio - Professional Portfolio Website
 
-A professional responsive portfolio website showcasing software engineering expertise, projects, skills, and experience.
+## Overview
+Professional responsive portfolio website showcasing software engineering expertise, projects, skills, and experience.
 
 ## Description
-
-This is a modern, single-page portfolio website built with HTML5 and CSS3. The site features a clean, professional design with smooth animations and responsive layout across all device sizes. It includes sections for hero introduction, featured projects, technical skills, testimonials, and contact information, designed to present a comprehensive overview of professional capabilities and achievements.
-
-## Setup & Usage
-
-### Quick Start
-1. **Open the file** - Simply open `portfolio_jared_andika.html` in any modern web browser
-2. **No installation required** - This is a standalone HTML/CSS file with no dependencies
-
-### Customization
-- Edit `portfolio_jared_andika.html` to update content, colors, and links
-- Modify CSS variables in the `<style>` section for custom theming
-- Update project links and contact information as needed
-
-### Deployment
-- Upload `portfolio_jared_andika.html` to any web hosting service
-- Rename to `index.html` for standard web server configuration
-- Works with GitHub Pages, Vercel, Netlify, or any static hosting
+Modern, single-page portfolio built with HTML5 and CSS3. Features clean professional design with smooth animations, responsive layout, and comprehensive overview sections including hero introduction, featured projects, technical skills, testimonials, and contact information.
 
 ## Features
-
 - 📱 Fully responsive design (mobile, tablet, desktop)
 - ✨ Smooth animations and transitions
 - 🎨 Modern color scheme with CSS variables
@@ -33,17 +16,27 @@ This is a modern, single-page portfolio website built with HTML5 and CSS3. The s
 - 📧 Contact section
 - 🔍 SEO-friendly structure
 
-## Browser Support
+## Setup & Usage
 
+### Quick Start
+1. Open `portfolio_jared_andika.html` in any modern web browser
+2. No installation required - standalone HTML/CSS file
+
+### Customization
+- Edit HTML file to update content, colors, and links
+- Modify CSS variables in `<style>` section for custom theming
+- Update project links and contact information as needed
+
+### Deployment
+- Upload to web hosting service
+- Rename to `index.html` for standard web server
+- Works with GitHub Pages, Vercel, Netlify, or any static hosting
+
+## Browser Support
 - Chrome/Edge 90+
 - Firefox 88+
 - Safari 14+
 - Mobile browsers (iOS Safari, Chrome Mobile)
 
 ## License
-
-Personal use. Feel free to use this as a template for your own portfolio.
-
-## Contact
-
-For inquiries or collaboration, visit the contact section in the portfolio or reach out directly.
+Personal use. Template available for portfolio inspiration.
